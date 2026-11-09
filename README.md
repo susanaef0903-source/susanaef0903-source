@@ -21,4 +21,6 @@ SQL · Python · Tableau · Statistics · AI & machine learning foundations
 
 ## 📫 Find me
 
-[**Website**](https://susanaef0903-source.github.io/personal-website/) · [**LinkedIn**](https://www.linkedin.com/in/susana-fernandez-rivera-b945383b8)
+[**Website**](https://susanaef0903-source.github.io/personal-website/) · [**LinkedIn**](https://www.linkedin.com/in/susana-fernandez-rivera-b945383b8) · [**Email**](mailto:susanafernandez.rivera.tech@gmail.com)
+
+📧 susanafernandez.rivera.tech@gmail.com
