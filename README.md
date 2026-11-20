@@ -15,9 +15,12 @@ For two decades I ran payroll and HR, built financial reports, implemented HR an
 - 🎬 **[Content Finder](https://github.com/susanaef0903-source/content-finder)**: search and reporting tool for 8,800+ streaming titles
 - 📊 **[Flask Analytics Dashboard](https://github.com/susanaef0903-source/flask-analytics-app)**: SQL, Plotly charts, a JSON API, and Tableau export
 - 💍 **[Marriage & Divorce in New York](https://github.com/susanaef0903-source/Marriage-Divorce-Capstone-DATA201)**: capstone on CDC and Census data, 2000 to 2019
+- 🎵 **[TikTok Claims Classification](https://github.com/susanaef0903-source/TikTok-Claims-Classification-Analysis)**: exploring claim vs. opinion videos in Python (Google Advanced Data Analytics)
 - 🔐 **[Botium Toys Security Audit](https://github.com/susanaef0903-source/Botium-Toys-Security-Audit)**: NIST CSF controls and compliance checklist
-- 🐍 **NYC Open Data in Python**: NYPD arrests, NYC 311, Regents exams, diabetes data
-- 🌱 **[Little Light](https://github.com/susanaef0903-source/little-light)**: a small, private comfort app
+- 🐍 **Python analytics projects**: [NYPD arrests](https://github.com/susanaef0903-source/NYPD-Arrests-Open-Data-Python-Project-3), [NYC 311](https://github.com/susanaef0903-source/Assignment-One-Python-Analytics-Class), [NYC Regents exams](https://github.com/susanaef0903-source/NYC-Public-Schools-Python-Project-1), [diabetes hospital data](https://github.com/susanaef0903-source/Diabetes-Public-Health-Python-Project-2), [CUNY faculty salaries](https://github.com/susanaef0903-source/Faculty-Salaries-Python-Analytics-Class), [gas mileage](https://github.com/susanaef0903-source/Assignment-Two-Python-Analytics-Class)
+- 🌱 **[Little Light](https://susanaef0903-source.github.io/little-light/)**: a small, private comfort app you can install on your phone ([code](https://github.com/susanaef0903-source/little-light))
+- 🔄 **[Unit Converter](https://sue-unit-converter.streamlit.app)**: built twice, in JavaScript and in Python/Streamlit ([code](https://github.com/susanaef0903-source/unit-converter))
+- ✊ **[Rock, Paper, Scissors](https://github.com/susanaef0903-source/rock-paper-scissors)**: browser game in HTML, CSS, and JavaScript, first to 5 wins
 - 📚 **[Study Hub](https://github.com/susanaef0903-source/study-hub)**: my study guides and certificates in one place
 - 🌐 **[My website](https://susanaef0903-source.github.io/personal-website/)**
 
