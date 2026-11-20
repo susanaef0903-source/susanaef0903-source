@@ -2,6 +2,8 @@
 
 **I'm not starting over. I'm bringing 20+ years of business experience into tech.**
 
+> *"Every day, a better version. Always evolving."* — Sue
+
 For two decades I ran payroll and HR, built financial reports, implemented HR and payroll systems, and trained teams through change. Now I'm building the technical side: data analytics, Python, SQL, Tableau, networking, and AI tools.
 
 ## 🎓 Certificates
@@ -11,8 +13,9 @@ For two decades I ran payroll and HR, built financial reports, implemented HR an
 - In progress: CompTIA Network+ training (Lehman College, CUNY) and the Google Advanced Data Analytics Certificate
 
 ## 🔭 Projects
+- 🎬 **[NYC Film Permits](https://github.com/susanaef0903-source/NYCFilmPermitsCapstone)**: Tableau capstone on 20,226 NYC film permits: where, what, when, and how long
 - 💵 **[NYC Payroll Explorer](https://sue-nyc-payroll.streamlit.app)**: live app on NYC's public payroll data (overtime by agency, top job-title pay, spending by borough)
-- 🎬 **[Content Finder](https://github.com/susanaef0903-source/content-finder)**: search and reporting tool for 8,800+ streaming titles
+- 🔎 **[Content Finder](https://github.com/susanaef0903-source/content-finder)**: search and reporting tool for 8,800+ streaming titles
 - 📊 **[Flask Analytics Dashboard](https://github.com/susanaef0903-source/flask-analytics-app)**: SQL, Plotly charts, a JSON API, and Tableau export
 - 💍 **[Marriage & Divorce in New York](https://github.com/susanaef0903-source/Marriage-Divorce-Capstone-DATA201)**: capstone on CDC and Census data, 2000 to 2019
 - 🎵 **[TikTok Claims Classification](https://github.com/susanaef0903-source/TikTok-Claims-Classification-Analysis)**: exploring claim vs. opinion videos in Python (Google Advanced Data Analytics)
