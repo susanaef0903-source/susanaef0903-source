@@ -7,6 +7,7 @@
 For two decades I ran payroll and HR, built financial reports, implemented HR and payroll systems, and trained teams through change. Now I'm building the technical side: data analytics, Python, SQL, Tableau, networking, and AI tools.
 
 ## 🎓 Certificates
+- Google AI Professional Certificate (Dec 2026)
 - Google Data Analytics Professional Certificate (Nov 2026)
 - Data Analytics and Data Science Certificate, LaGuardia Community College, CUNY (Nov 2026)
 - Google Data-Driven Decision Making Professional Certificate (Nov 2026)
