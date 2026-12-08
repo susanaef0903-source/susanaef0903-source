@@ -9,7 +9,7 @@ For two decades I ran payroll and HR, built financial reports, implemented HR an
 ## 🎓 Certificates
 - Google AI Professional Certificate (Dec 2026)
 - Google Data Analytics Professional Certificate (Nov 2026)
-- Data Analytics and Data Science Certificate, LaGuardia Community College, CUNY (Nov 2026)
+- [Data Analytics Certificate](https://www.credly.com/badges/ad6e1a08-bfe4-448f-8a6f-b5a47435a8c8/public_url), LaGuardia Community College, CUNY (Dec 2026)
 - Google Data-Driven Decision Making Professional Certificate (Nov 2026)
 - In progress: CompTIA Network+ training (Lehman College, CUNY) and the Google Advanced Data Analytics Certificate
 
