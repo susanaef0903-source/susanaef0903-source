@@ -7,10 +7,13 @@
 For two decades I ran payroll and HR, built financial reports, implemented HR and payroll systems, and trained teams through change. Now I'm building the technical side: data analytics, Python, SQL, Tableau, networking, and AI tools.
 
 ## 🎓 Certificates
+- [IBM Data Analysis and Visualization Foundations Specialization](https://coursera.org/verify/specialization/XWK3GY3V5DJV) (Dec 2026)
+- [Google People Management Essentials Specialization](https://coursera.org/verify/specialization/63HFOWIH014E) (Dec 2026)
+- [The Basics of Google Cloud Compute Skill Badge](https://www.credly.com/badges/2405d78b-e3e0-4029-95d0-69502d21bc14/public_url) (Dec 2026)
 - Google AI Professional Certificate (Dec 2026)
-- Google Data Analytics Professional Certificate (Nov 2026)
+- [Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/KQZ69W4Y6Z4G) (Nov 2026)
 - [Data Analytics Certificate](https://www.credly.com/badges/ad6e1a08-bfe4-448f-8a6f-b5a47435a8c8/public_url), LaGuardia Community College, CUNY (Nov 2026)
-- Google Data-Driven Decision Making Professional Certificate (Nov 2026)
+- [Google Data-Driven Decision Making Professional Certificate](https://coursera.org/verify/specialization/41P0OJXK8WMS) (Nov 2026)
 - In progress: CompTIA Network+ training (Lehman College, CUNY) and the Google Advanced Data Analytics Certificate
 
 ## 🔭 Projects
