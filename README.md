@@ -17,6 +17,7 @@ For two decades I ran payroll and HR, built financial reports, implemented HR an
 - In progress: CompTIA Network+ training (Lehman College, CUNY) and the Google Advanced Data Analytics Certificate
 
 ## 🔭 Projects
+- **[The Vendor Problem](https://github.com/susanaef0903-source/VendorProblemCapstone)** · Google Data Analytics capstone. I used Python and pandas to analyze 8,091 healthcare data breaches. Vendors were involved in about 30% of breaches but accounted for over half of the people affected. [View the notebook on Kaggle](https://www.kaggle.com/code/suesue88/vendor-problem-analysis)
 - 🎬 **[NYC Film Permits](https://github.com/susanaef0903-source/NYCFilmPermitsCapstone)**: Tableau capstone on 20,226 NYC film permits: where, what, when, and how long
 - 💵 **[NYC Payroll Explorer](https://sue-nyc-payroll.streamlit.app)**: live app on NYC's public payroll data (overtime by agency, top job-title pay, spending by borough)
 - 🔎 **[Content Finder](https://sue-content-finder.streamlit.app/)**: search and reporting tool for 8,800+ streaming titles ([code](https://github.com/susanaef0903-source/content-finder))
