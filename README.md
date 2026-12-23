@@ -8,6 +8,18 @@ For two decades I ran payroll and HR, built financial reports, implemented HR an
 
 ## Featured projects
 
+### [AI lesson builder with Google ADK](https://github.com/susanaef0903-source/study-hub/blob/master/agent-lesson.md)
+
+I tested a Python workflow in Colab using Vertex AI. A researcher gathers sources, a judge requests revisions or approves the findings, and a content builder creates the lesson. The live run produced five sections explaining DHCP and DNS.
+
+OpenAI Codex assisted with troubleshooting, validation and documentation.
+
+### [NYC taxi tip prediction with NVIDIA](https://github.com/susanaef0903-source/study-hub/blob/master/taxi-tips.md)
+
+I compared CPU and NVIDIA T4 performance on 2,298,343 cleaned NYC taxi trips in Google Colab. The measured stages took 24.64 seconds on CPU and 14.11 on GPU, a 1.75 times speedup in this run.
+
+OpenAI Codex assisted with troubleshooting, validation and documentation.
+
 ### [Mona’s Bookmark Manager](https://github.com/susanaef0903-source/skills-idea-to-merge-with-the-copilot-app)
 
 **Guided GitHub Skills project**
