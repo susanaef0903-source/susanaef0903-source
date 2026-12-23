@@ -8,6 +8,12 @@ For two decades I ran payroll and HR, built financial reports, implemented HR an
 
 ## Featured projects
 
+### [Mona’s Bookmark Manager](https://github.com/susanaef0903-source/skills-idea-to-merge-with-the-copilot-app)
+
+**Guided GitHub Skills project**
+
+I worked with GitHub Copilot and OpenAI Codex to build and test a bookmark manager using Astro and TypeScript. We verified that saved links and their short codes stayed visible after a page refresh. I reviewed changes, merged pull requests and used GitHub Actions to check the results. We used Playwright to capture the working app and planned search and individual bookmark deletion for a future release.
+
 ### [NYC Payroll Explorer](https://sue-nyc-payroll.streamlit.app)
 
 Which city agencies spend the most on overtime? I built an interactive app to compare overtime by agency, pay by job title and spending by borough.
